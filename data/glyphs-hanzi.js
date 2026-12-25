@@ -22,7 +22,7 @@
       gridType: "tian",
       strokesCount: 1,
       dotsCount: 1,
-      description: "一，只有一筆：由左往右平平的一橫",
+      description: "一，只有一󠇢筆：由左往右平平的一󠇢橫",
       strokes: [
         {
           index: 0,
@@ -117,7 +117,7 @@
         {
           index: 0,
           name: "豎",
-          direction: "第 1 筆：左側一豎，由上往下",
+          direction: "第 1 筆：左側一󠇡豎，由上往下",
           start: [22, 22],
           points: [
             [22, 22], [22, 42], [22, 60], [22, 78]
@@ -153,7 +153,7 @@
         {
           index: 4,
           name: "橫",
-          direction: "第 5 筆：底部一橫封口，由左往右",
+          direction: "第 5 筆：底部一󠇢橫封口，由左往右",
           start: [22, 78],
           points: [
             [22, 78], [50, 78], [78, 78]
@@ -183,7 +183,7 @@
         {
           index: 1,
           name: "豎",
-          direction: "第 2 筆：斜向下一豎",
+          direction: "第 2 筆：斜向下一󠇡豎",
           start: [48, 22],
           points: [
             [48, 22], [45, 40], [42, 58], [38, 76]
@@ -222,7 +222,7 @@
         {
           index: 0,
           name: "點",
-          direction: "第 1 筆：上方一點，由上往下",
+          direction: "第 1 筆：上方一󠇢點，由上往下",
           start: [50, 16],
           points: [
             [50, 16], [50, 24], [50, 30]
@@ -270,7 +270,7 @@
         {
           index: 0,
           name: "橫",
-          direction: "第 1 筆：一橫微右上斜，由左往右",
+          direction: "第 1 筆：一󠇢橫微右上斜，由左往右",
           start: [18, 48],
           points: [
             [18, 48], [40, 46], [62, 44], [82, 42]
@@ -295,7 +295,7 @@
       gridType: "tian",
       strokesCount: 2,
       dotsCount: 8,
-      description: "八，共兩筆：撇、捺（先左撇後右捺，中間不相碰）",
+      description: "八，共兩筆：撇、捺（先左撇後右捺，中間不相󠇡碰）",
       strokes: [
         {
           index: 0,
@@ -360,7 +360,7 @@
         {
           index: 0,
           name: "橫",
-          direction: "第 1 筆：一橫，由左往右",
+          direction: "第 1 筆：一󠇢橫，由左往右",
           start: [16, 50],
           points: [
             [16, 50], [38, 50], [62, 50], [84, 50]
@@ -369,7 +369,7 @@
         {
           index: 1,
           name: "豎",
-          direction: "第 2 筆：一豎，由上往下",
+          direction: "第 2 筆：一󠇡豎，由上往下",
           start: [50, 16],
           points: [
             [50, 16], [50, 38], [50, 62], [50, 84]

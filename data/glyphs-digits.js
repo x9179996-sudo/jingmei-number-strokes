@@ -21,12 +21,12 @@
       gridType: "tian",
       strokesCount: 1,
       dotsCount: 0,
-      description: "0 是空空的盤子，一筆畫逆時針繞一圈",
+      description: "0 是空空的盤子󠇡，一󠇢筆畫逆時針繞一󠇢圈",
       strokes: [
         {
           index: 0,
           name: "橢圓",
-          direction: "由上方中間起筆，逆時針繞一圈回到起點",
+          direction: "由上方中間起筆，逆時針繞一󠇢圈回到起點",
           start: [50, 15],
           points: [
             [50, 15], [38, 18], [28, 28], [24, 42], [24, 58], [28, 72], [38, 82],
@@ -44,12 +44,12 @@
       gridType: "tian",
       strokesCount: 1,
       dotsCount: 1,
-      description: "1 像小鉛筆，由上往下一豎",
+      description: "1 像小鉛筆，由上往下一󠇡豎",
       strokes: [
         {
           index: 0,
           name: "豎",
-          direction: "由上往下一豎",
+          direction: "由上往下一󠇡豎",
           start: [50, 15],
           points: [
             [50, 15], [50, 32], [50, 50], [50, 68], [50, 85]
@@ -65,12 +65,12 @@
       gridType: "tian",
       strokesCount: 1,
       dotsCount: 2,
-      description: "2 像小鴨子，從左上彎到右上，斜向左下到底，再往右一橫",
+      description: "2 像小鴨子󠇡，從左上彎到右上，斜向左下到底，再往右一󠇢橫",
       strokes: [
         {
           index: 0,
           name: "弧斜橫",
-          direction: "從左上起筆，往右上彎出順時針弧線，斜向左下到底，再往右一橫",
+          direction: "從左上起筆，往右上彎出順時針弧線，斜向左下到底，再往右一󠇢橫",
           start: [30, 32],
           points: [
             [30, 32], [35, 22], [48, 16], [62, 18], [70, 28], [68, 42],
@@ -110,12 +110,12 @@
       gridType: "tian",
       strokesCount: 2,
       dotsCount: 4,
-      description: "4 像小旗子，斜折橫、一豎穿過，上方開口不相連",
+      description: "4 像小旗子󠇡，斜折橫、一󠇡豎穿過，上方開口不相󠇡連",
       strokes: [
         {
           index: 0,
           name: "斜折橫",
-          direction: "從上方往左下斜，到底後轉向右一橫",
+          direction: "從上方往左下斜，到底後轉向右一󠇢橫",
           start: [56, 16],
           points: [
             [56, 16], [42, 38], [24, 62], [48, 62], [76, 62]
@@ -124,7 +124,7 @@
         {
           index: 1,
           name: "豎",
-          direction: "右側一豎，由上往下穿過橫線",
+          direction: "右側一󠇡豎，由上往下穿過橫線",
           start: [62, 36],
           points: [
             [62, 36], [62, 50], [62, 65], [62, 85]
@@ -140,12 +140,12 @@
       gridType: "tian",
       strokesCount: 2,
       dotsCount: 5,
-      description: "5 是短豎加大肚子弧線，最後戴頂小帽子一橫",
+      description: "5 是短豎加大肚子󠇡弧線，最後戴頂小帽子󠇡一󠇢橫",
       strokes: [
         {
           index: 0,
           name: "豎彎弧",
-          direction: "從左上往下一短豎，接著往右繞出下方大弧（順時針），到左下收筆",
+          direction: "從左上往下一󠇢短豎，接著往右繞出下方大弧（順時針），到左下收筆",
           start: [32, 22],
           points: [
             [32, 22], [32, 48], [48, 46], [68, 54], [72, 68], [62, 82], [46, 85], [30, 78]
@@ -154,7 +154,7 @@
         {
           index: 1,
           name: "橫",
-          direction: "上方一橫，從豎的頂端由左往右",
+          direction: "上方一󠇢橫，從豎的頂端由左往右",
           start: [32, 22],
           points: [
             [32, 22], [52, 22], [70, 22]
@@ -170,7 +170,7 @@
       gridType: "tian",
       strokesCount: 1,
       dotsCount: 6,
-      description: "6 像小哨子，從右上往左下彎到底，再繞出一個小圓圈",
+      description: "6 像小哨子󠇡，從右上往左下彎到底，再繞出一󠇡個󠇡小圓圈",
       strokes: [
         {
           index: 0,
@@ -193,12 +193,12 @@
       strokeWidth: 9,
       strokesCount: 2,
       dotsCount: 7,
-      description: "7 像柺杖，翰林版左上一小豎，接著一橫折斜向左下",
+      description: "7 像柺杖，翰林版左上一󠇢小豎，接著一󠇢橫折斜向左下",
       strokes: [
         {
           index: 0,
           name: "小豎",
-          direction: "左上一小豎，由上往下",
+          direction: "左上一󠇢小豎，由上往下",
           start: [28, 18],
           points: [
             [28, 18], [28, 32]
@@ -207,7 +207,7 @@
         {
           index: 1,
           name: "橫斜折",
-          direction: "一橫由左往右，到右端轉斜向左下",
+          direction: "一󠇢橫由左往右，到右端轉斜向左下",
           start: [28, 32],
           points: [
             [28, 32], [50, 30], [72, 30], [58, 56], [44, 85]
@@ -246,12 +246,12 @@
       gridType: "tian",
       strokesCount: 1,
       dotsCount: 9,
-      description: "9 像氣球，右上起筆逆時針繞一圈，再筆直往下一豎到底",
+      description: "9 像氣球，右上起筆逆時針繞一󠇢圈，再筆直往下一󠇡豎到底",
       strokes: [
         {
           index: 0,
           name: "圈豎",
-          direction: "從右上起筆，逆時針繞一圈回到右上，再往下直直的寫到底",
+          direction: "從右上起筆，逆時針繞一󠇢圈回到右上，再往下直直的寫到底",
           start: [68, 28],
           points: [
             [68, 28], [54, 18], [38, 24], [34, 38], [42, 50], [56, 52], [68, 42], [68, 28],
@@ -268,11 +268,11 @@
       gridType: "tian",
       strokesCount: 2,
       dotsCount: 10,
-      description: "10 是 1 和 0 的好朋友，先寫 1，再寫 0",
+      description: "10 是 1 和󠇡 0 的好朋友，先寫 1，再寫 0",
       strokes: [
         {
           index: 0,
-          name: "一豎",
+          name: "一󠇡豎",
           direction: "左邊 1，由上往下",
           start: [30, 16],
           points: [
@@ -282,7 +282,7 @@
         {
           index: 1,
           name: "橢圓",
-          direction: "右邊 0，從上方起筆逆時針繞一圈回到起點",
+          direction: "右邊 0，從上方起筆逆時針繞一󠇢圈回到起點",
           start: [68, 16],
           points: [
             [68, 16], [58, 20], [50, 34], [48, 50], [50, 66], [58, 80],

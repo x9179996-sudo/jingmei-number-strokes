@@ -635,18 +635,21 @@
       {
         sequence: [2, 3, null, 5, null],
         answers: [4, 6],
+        fullSequence: [2, 3, 4, 5, 6],
         direction: 'asc',
         step: 1
       },
       {
         sequence: [5, null, 7, null, null, 10],
         answers: [6, 8, 9],
+        fullSequence: [5, 6, 7, 8, 9, 10],
         direction: 'asc',
         step: 1
       },
       {
         sequence: [1, null, 3, null, null, 6, 7, null],
         answers: [2, 4, 5, 8],
+        fullSequence: [1, 2, 3, 4, 5, 6, 7, 8],
         direction: 'asc',
         step: 1
       }
@@ -805,6 +808,7 @@
     }
 
     speak(text) {
+      text = String(text || '').replace(/[\u{E0100}-\u{E01EF}]/gu, ''); // 去掉字型用的讀音選擇碼
       if (!this.supported || !this.enabled || !text) return;
       try {
         window.speechSynthesis.cancel();

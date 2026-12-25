@@ -295,6 +295,14 @@ for (let i = 0; i < 200; i++) {
   assert(isValid, `接龍第 ${i + 1} 題（${dir}）格式與數序必須合規`);
   if (isValid) solitaireValidCount++;
 }
+for (let level = 1; level <= 5; level++) {
+  SolitaireGenerator.getLevelQuestions(level).forEach((q, i) => {
+    const full = q.fullSequence || [];
+    const blanks = full.filter((_, k) => q.sequence[k] === null);
+    assert(full.length === q.sequence.length && JSON.stringify(blanks) === JSON.stringify(q.answers) &&
+      q.sequence.every((v, k) => v === null || v === full[k]), `接龍第 ${level} 關第 ${i + 1} 題必須有完整答案`);
+  });
+}
 console.log(`  -> 隨機產生 200 題（遞增 ${ascCount} 題，遞減 ${descCount} 題），全數合規：${solitaireValidCount}/200\n`);
 
 // ----------------------------------------------------
