@@ -874,7 +874,9 @@
       .canvas-wrapper.reading #stroke-canvas { display: none; }
       .canvas-wrapper.reading .read-count-card { position: static; padding: 20px 12px; }
       .counterpart-display { flex-wrap: wrap; justify-content: center; gap: 12px; }
-      .display-big-counterpart { white-space: nowrap; }
+      .display-big-counterpart { text-align: center; line-height: 1.2; }
+      /* 字型在每個注音符號右側留白，收緊字距才放得進手機寬度 */
+      .counterpart-bpmf { display: inline-block; white-space: nowrap; letter-spacing: -0.45em; padding-right: 0.45em; }
       .read-actions { flex-wrap: wrap; justify-content: center; }
       .read-actions .btn { white-space: nowrap; }
       .practice-controls { max-width: 100%; }
@@ -1112,15 +1114,6 @@
               <stop offset="0%" stop-color="#86efac" />
               <stop offset="100%" stop-color="#22c55e" />
             </linearGradient>
-            <!-- 同步定義 sandGrad 與 forestGrad 確保任何參照均可正確填色 -->
-            <linearGradient id="sandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#fef08a" />
-              <stop offset="100%" stop-color="#fde047" />
-            </linearGradient>
-            <linearGradient id="forestGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#86efac" />
-              <stop offset="100%" stop-color="#22c55e" />
-            </linearGradient>
           </defs>
 
           <!-- 海洋垂直底圖 -->
@@ -1163,8 +1156,8 @@
 
           <!-- 1. 數字島 A (手機版，共用寬版圖形與填色裝飾) -->
           <g class="svg-island-group" id="svg-island-digits-a-mob" transform="translate(35, -40)" onclick="openIslandModal('digits-a')">
-            <path d="M100,170 C90,125 160,95 210,115 C250,130 260,180 240,215 C210,248 130,238 100,170 Z" fill="url(#sandGrad)" stroke="#ca8a04" stroke-width="3" />
-            <path d="M120,165 C115,135 165,115 195,128 C225,138 235,178 220,200 C195,225 140,215 120,165 Z" fill="url(#forestGrad)" />
+            <path d="M100,170 C90,125 160,95 210,115 C250,130 260,180 240,215 C210,248 130,238 100,170 Z" fill="url(#sandGradMob)" stroke="#ca8a04" stroke-width="3" />
+            <path d="M120,165 C115,135 165,115 195,128 C225,138 235,178 220,200 C195,225 140,215 120,165 Z" fill="url(#forestGradMob)" />
             <path d="M160,160 Q155,135 150,125" stroke="#854d0e" stroke-width="3.5" fill="none" stroke-linecap="round" />
             <circle cx="146" cy="122" r="11" fill="#15803d" />
             <circle cx="156" cy="122" r="9" fill="#16a34a" />
@@ -1176,8 +1169,8 @@
 
           <!-- 2. 數字島 B (手機版，共用寬版圖形與填色裝飾) -->
           <g class="svg-island-group" id="svg-island-digits-b-mob" transform="translate(-290, 220)" onclick="openIslandModal('digits-b')">
-            <path d="M420,140 C410,95 480,70 530,90 C580,110 590,160 565,195 C530,228 450,215 420,140 Z" fill="url(#sandGrad)" stroke="#ca8a04" stroke-width="3" />
-            <path d="M440,135 C435,108 485,88 515,102 C545,116 555,155 540,180 C515,205 460,195 440,135 Z" fill="url(#forestGrad)" />
+            <path d="M420,140 C410,95 480,70 530,90 C580,110 590,160 565,195 C530,228 450,215 420,140 Z" fill="url(#sandGradMob)" stroke="#ca8a04" stroke-width="3" />
+            <path d="M440,135 C435,108 485,88 515,102 C545,116 555,155 540,180 C515,205 460,195 440,135 Z" fill="url(#forestGradMob)" />
             <circle cx="490" cy="130" r="10" fill="#ef4444" />
             <path d="M490,120 A10,10 0 0,1 490,140 Z" fill="#ffffff" />
             <g data-flag="digits-b" id="flag-mobile-digits-b" style="display:none;" transform="translate(510, 65)">
@@ -1188,8 +1181,8 @@
 
           <!-- 3. 國字島 A (手機版，共用寬版圖形與填色裝飾) -->
           <g class="svg-island-group" id="svg-island-hanzi-a-mob" transform="translate(-20, 225)" onclick="openIslandModal('hanzi-a')">
-            <path d="M150,380 C135,325 210,295 260,320 C310,345 320,400 290,438 C255,478 175,460 150,380 Z" fill="url(#sandGrad)" stroke="#ca8a04" stroke-width="3" />
-            <path d="M170,375 C160,338 215,315 245,335 C275,355 285,395 265,422 C240,450 185,438 170,375 Z" fill="url(#forestGrad)" />
+            <path d="M150,380 C135,325 210,295 260,320 C310,345 320,400 290,438 C255,478 175,460 150,380 Z" fill="url(#sandGradMob)" stroke="#ca8a04" stroke-width="3" />
+            <path d="M170,375 C160,338 215,315 245,335 C275,355 285,395 265,422 C240,450 185,438 170,375 Z" fill="url(#forestGradMob)" />
             <path d="M220,360 Q225,335 230,325" stroke="#854d0e" stroke-width="3.5" fill="none" stroke-linecap="round" />
             <circle cx="232" cy="322" r="11" fill="#15803d" />
             <g data-flag="hanzi-a" id="flag-mobile-hanzi-a" style="display:none;" transform="translate(240, 290)">
@@ -1200,8 +1193,8 @@
 
           <!-- 4. 國字島 B (手機版，共用寬版圖形與填色裝飾) -->
           <g class="svg-island-group" id="svg-island-hanzi-b-mob" transform="translate(-330, 465)" onclick="openIslandModal('hanzi-b')">
-            <path d="M460,370 C445,315 525,290 575,315 C625,340 630,395 605,435 C570,475 490,458 460,370 Z" fill="url(#sandGrad)" stroke="#ca8a04" stroke-width="3" />
-            <path d="M480,365 C470,328 530,308 560,328 C590,348 595,390 575,418 C550,448 495,435 480,365 Z" fill="url(#forestGrad)" />
+            <path d="M460,370 C445,315 525,290 575,315 C625,340 630,395 605,435 C570,475 490,458 460,370 Z" fill="url(#sandGradMob)" stroke="#ca8a04" stroke-width="3" />
+            <path d="M480,365 C470,328 530,308 560,328 C590,348 595,390 575,418 C550,448 495,435 480,365 Z" fill="url(#forestGradMob)" />
             <circle cx="520" cy="355" r="9" fill="#f43f5e" />
             <circle cx="538" cy="350" r="7" fill="#fbbf24" />
             <g data-flag="hanzi-b" id="flag-mobile-hanzi-b" style="display:none;" transform="translate(550, 285)">
@@ -1212,8 +1205,8 @@
 
           <!-- 5. 接龍島 (手機版，共用寬版圖形與填色裝飾) -->
           <g class="svg-island-group" id="svg-island-solitaire-mob" transform="translate(-620, 800)" onclick="openIslandModal('solitaire')">
-            <path d="M740,260 C720,195 820,165 875,195 C930,225 940,290 910,332 C865,378 770,360 740,260 Z" fill="url(#sandGrad)" stroke="#ca8a04" stroke-width="3.5" />
-            <path d="M765,255 C750,210 825,185 865,210 C905,232 910,285 885,318 C850,350 785,338 765,255 Z" fill="url(#forestGrad)" />
+            <path d="M740,260 C720,195 820,165 875,195 C930,225 940,290 910,332 C865,378 770,360 740,260 Z" fill="url(#sandGradMob)" stroke="#ca8a04" stroke-width="3.5" />
+            <path d="M765,255 C750,210 825,185 865,210 C905,232 910,285 885,318 C850,350 785,338 765,255 Z" fill="url(#forestGradMob)" />
             <polygon points="815,240 825,215 835,240" fill="#a855f7" stroke="#6b21a8" stroke-width="1.5" />
             <polygon points="835,245 845,220 855,245" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5" />
             <g data-flag="solitaire" id="flag-mobile-solitaire" style="display:none;" transform="translate(850, 170)">
@@ -1989,7 +1982,14 @@
     function setupReadAndCountCard() {
       const isDigit = (curGlyph.type === 'digit');
       document.getElementById('read-primary-char').textContent = curGlyph.character;
-      document.getElementById('read-counterpart-char').textContent = isDigit ? (curGlyph.counterpart + ' ' + (curGlyph.counterpartBpmf || '')) : curGlyph.counterpart;
+      const counterpartEl = document.getElementById('read-counterpart-char');
+      counterpartEl.textContent = curGlyph.counterpart;
+      if (isDigit && curGlyph.counterpartBpmf) {
+        const bpmf = document.createElement('span');
+        bpmf.className = 'counterpart-bpmf';
+        bpmf.textContent = curGlyph.counterpartBpmf;
+        counterpartEl.append(' ', bpmf);
+      }
 
       const dotsContainer = document.getElementById('dots-container');
       dotsContainer.innerHTML = '';
@@ -2187,9 +2187,11 @@
         if (nextBlank !== null) {
           selectBlankCell(nextBlank);
         } else {
+          curSelectedBlankIndex = null; // 等換題時不再接受點按，避免連點跳題
           document.getElementById('sol-hint-text').textContent = '🎉 答對了！太厲害了！';
           soundSynth.playStarEarned();
           setTimeout(() => {
+            if (curSolQuestions[curSolQIndex] !== q) return; // 已換到別的關卡
             curSolQIndex++;
             if (curSolQIndex < curSolQuestions.length) {
               document.getElementById('sol-hint-text').textContent = '點一󠇡下橘色空󠇡格，再點下方數字填入喔！';
