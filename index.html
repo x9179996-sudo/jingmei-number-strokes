@@ -435,7 +435,9 @@
     }
 
     .display-big-char { font-size: 72px; font-weight: bold; color: #0284c7; line-height: 1; }
-    .display-big-counterpart { font-size: 58px; font-weight: bold; color: #f97316; line-height: 1; }
+    .display-big-counterpart { font-size: 58px; font-weight: bold; color: #f97316; line-height: 1.2; text-align: center; }
+    /* 注音整組不拆行；字型在每個符號右側留白，收緊字距才放得進卡片 */
+    .counterpart-bpmf { display: inline-block; white-space: nowrap; letter-spacing: -0.45em; padding-right: 0.45em; }
 
     .dots-container {
       display: flex;
@@ -874,9 +876,6 @@
       .canvas-wrapper.reading #stroke-canvas { display: none; }
       .canvas-wrapper.reading .read-count-card { position: static; padding: 20px 12px; }
       .counterpart-display { flex-wrap: wrap; justify-content: center; gap: 12px; }
-      .display-big-counterpart { text-align: center; line-height: 1.2; }
-      /* 字型在每個注音符號右側留白，收緊字距才放得進手機寬度 */
-      .counterpart-bpmf { display: inline-block; white-space: nowrap; letter-spacing: -0.45em; padding-right: 0.45em; }
       .read-actions { flex-wrap: wrap; justify-content: center; }
       .read-actions .btn { white-space: nowrap; }
       .practice-controls { max-width: 100%; }
